@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Software Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>John Doe</h1> <!-- Replace with your name -->
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>
+        I'm a passionate software developer who loves building efficient, scalable, and user-friendly applications. 
+        With experience in full-stack development, I specialize in technologies like JavaScript, React, Node.js, and Python.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>TaskMaster App</h3>
+          <p>A full-stack productivity app for managing tasks and deadlines. Built with React, Express, and MongoDB.</p>
+        </div>
+        <div class="project-card">
+          <h3>DevConnect</h3>
+          <p>A social networking site for developers to share code, collaborate on projects, and find jobs. Built with MERN stack.</p>
+        </div>
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>My personal portfolio website showcasing my skills and projects. Responsive and built using HTML, CSS, and JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="form-status"></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 John Doe. All rights reserved.</p> <!-- Replace with your name -->
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
